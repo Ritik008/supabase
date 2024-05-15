@@ -2,7 +2,7 @@
   "name": "icons",
   "main": "./src/icons/index.ts",
   "scripts": {
-    "build:icons": "build-icons --templateSrc=./scripts/exportTemplate.mjs --renderUniqueKey --iconFileExtension=.ts --exportFileName=index.ts"
+    "build:icons": "node init && build-icons --templateSrc=./scripts/exportTemplate.mjs --renderUniqueKey --iconFileExtension=.ts --exportFileName=index.ts"
   },
   "dependencies": {
     "typescript": "^5.4.3",

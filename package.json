@@ -5,16 +5,22 @@
   "author": "Supabase, Inc.",
   "license": "Apache-2.0",
   "private": true,
-  "workspaces": ["apps/*", "apps/docs/spec/parser", "tests", "playwright-tests", "packages/*"],
+  "workspaces": [
+    "apps/*",
+    "apps/docs/spec/parser",
+    "tests",
+    "playwright-tests",
+    "packages/*"
+  ],
   "scripts": {
-    "build": "turbo run build",
-    "build:studio": "turbo run build --filter=studio",
-    "dev": "turbo run dev --parallel",
-    "dev:reference": "turbo run dev --filter=reference --parallel",
-    "dev:studio": "turbo run dev --filter=studio --parallel",
-    "dev:docs": "turbo run dev --filter=docs --parallel",
-    "dev:www": "turbo run dev --filter=www --parallel",
-    "dev:database-design": "turbo run dev --filter=database-design --parallel",
+    "build": "node init && turbo run build",
+    "build:studio": "node init && turbo run build --filter=studio",
+    "dev": "node init && turbo run dev --parallel",
+    "dev:reference": "node init && turbo run dev --filter=reference --parallel",
+    "dev:studio": "node init && turbo run dev --filter=studio --parallel",
+    "dev:docs": "node init && turbo run dev --filter=docs --parallel",
+    "dev:www": "node init && turbo run dev --filter=www --parallel",
+    "dev:database-design": "node init && turbo run dev --filter=database-design --parallel",
     "lint": "turbo run lint",
     "typecheck": "turbo --continue typecheck",
     "format": "prettier --write \"apps/**/*.{js,jsx,ts,tsx,css,md,mdx,json}\" \"packages/pg-meta/**/*.ts\"",
@@ -47,7 +53,14 @@
     "npm": ">=9.0.0",
     "node": ">=20.0.0"
   },
-  "keywords": ["postgres", "firebase", "storage", "functions", "database", "auth"],
+  "keywords": [
+    "postgres",
+    "firebase",
+    "storage",
+    "functions",
+    "database",
+    "auth"
+  ],
   "volta": {
     "node": "20.11.1"
   }
